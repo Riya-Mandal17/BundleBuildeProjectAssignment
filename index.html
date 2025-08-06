@@ -1,0 +1,47 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bundle Offer Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="heading-section"><h1>Buy 3 and Save 30%</h1></div>
+    <div class="container">
+      <!--product list Items -->
+      <div class="products" id="product-list"></div>
+
+      <!-- Bundle section -->
+      <div class="bundle-section" id="bundle-summary">
+        <h2>Create a Bundle</h2>
+        <p>
+          Add at <strong>least 3</strong> products and <strong>Save 30%</strong>
+        </p>
+
+        <!-- progress bar -->
+        <div class="progress-container">
+          <div id="bundle-progress" class="progress-bar"></div>
+        </div>
+
+        <!-- price-summary -->
+        <ul id="bundle-items"></ul>
+        <div class="price-summary">
+          <div class="summary-row discount-row">
+            <span>Discount</span>
+            <span id="discount-amount">-$0.00</span>
+          </div>
+          <div class="summary-row subtotal-row">
+            <span>Subtotal</span>
+            <span id="subtotal">$0.00</span>
+          </div>
+          <button class="btn-proceed" id="proceed-btn" disabled>
+            Add 3 Items to Proceed
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

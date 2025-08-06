@@ -1,0 +1,257 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  gap: 40px;
+  padding:2px;
+} 
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.heading-section{
+  width: 100%;
+  height: 44px;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.product {
+  padding: 1rem;
+  text-align: center;
+}
+.product img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.product-title {
+  margin: 1rem 0 0.5rem;
+  font-weight: bold;
+}
+.price {
+  color: #666;
+  margin-bottom: 1rem;
+}
+.product button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+#proceed-btn:disabled {
+  background-color: #101010;
+  color: #ebe6e6;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.bundle-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-top: 3rem;
+  border: 4px solid #0d0d0d;
+  padding: 1rem;
+  width: 300px;
+  float: right;
+}
+.bundle-section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.bundle-section ul {
+  list-style: none;
+  padding: 0;
+}
+.bundle-section li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.bundle-section .subtotal {
+  text-align: left;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.progress-container {
+  width: 100%;
+  background: #eee;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+.progress-bar {
+  height: 10px;
+  background: rgb(10, 10, 10);
+  color: white;
+  text-align: center;
+  line-height: 20px;
+  width: 0;
+  transition: width 0.3s;
+}
+
+.btn-proceed {
+  width: 306px;
+  height: 55px;
+  margin-top: 1rem;
+  padding: 16px;
+  background: black;
+  color: white;
+  border: 1px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.lidiv {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.picdiv img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+}
+
+.detailsdiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-name {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.quantity-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.quantity-controls button {
+  padding: 4px 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.price-summary {
+  display: flex;
+  flex-direction: column;
+  width: 306px;
+  height: 147px;
+  gap: 1px;
+  margin-top: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between; 
+  gap: 50px;
+  font-size: 16px;
+  font-weight: 500; 
+}
+
+.total-row {
+  width: 306px;
+  height: 36px;
+}
+
+.subtotal-row {
+  width: 306px;
+  height: 40px;
+  font-weight: bold;
+}
+
+ .btn-section {
+  width: 326.67px;
+  height: 40px;
+  border: 1px solid #000;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.btn-addbundle {
+  width: 300px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+.btn-addbundle :hover{
+   background-color: #0c0b0b;
+}
+
+.local-icon {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.local-icon svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.btn-section.btn-disabled {
+  background-color: #101010;
+  color: #ebe6e6;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
+.btn-section:disabled {
+  background-color: #101010;
+  color: #ebe6e6;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-section:hover {
+  background-color: #0a0a0a;
+}
+
+.btn-section.btn-disabled:hover {
+  background-color: #202020;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.btn-addbundle:hover {
+  background-color: #333;
+  color: #fff;
+  transform: scale(1.02);
+  cursor: pointer;
+}
+.btn-addbundle:disabled {
+  background-color: #202020;
+  color: #eee;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
